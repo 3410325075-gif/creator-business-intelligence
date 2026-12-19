@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+private-batch/
+private/
+outputs/
+*.xlsx
+*.xls
+*.csv
