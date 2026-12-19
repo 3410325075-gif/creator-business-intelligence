@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "creator-business-intelligence",
+  "version": "1.2.0",
+  "description": "Evidence-led adaptive research of creator accounts, content, audience, operations and business models.",
+  "author": {
+    "name": "Nova Dancers Club"
+  },
+  "keywords": [
+    "creator research",
+    "business analysis",
+    "social media",
+    "content strategy",
+    "case studies"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Creator Business Intelligence",
+        "shortDescription": "自媒体账号与商业案例研究",
+        "longDescription": "从账号名称、主页链接或授权表格出发，基于可核验的信息研究内容、用户、运营和商业模式，并结合使用者目标提出可验证的迁移建议。证据不足时缩小研究范围，不虚构数据。连接器和公开网页访问取决于使用环境；本插件不含爬虫、付费接口或登录凭证。",
+        "developerName": "Nova Dancers Club",
+        "category": "Productivity",
+        "capabilities": []
+      }
+    }
+  },
+  "repository": "https://github.com/3410325075-gif/creator-business-intelligence"
+}

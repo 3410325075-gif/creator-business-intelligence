@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Business Intelligence"
+  short_description: "基于真实证据自适应研究创作者内容、用户、运营和商业模式"
+  default_prompt: "使用 $creator-business-intelligence 拆解我提供的账号和数据，识别最值得研究的问题并给出有证据的洞察。"
